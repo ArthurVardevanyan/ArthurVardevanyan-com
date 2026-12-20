@@ -9,5 +9,6 @@ resources:
   - ./sa.yaml
   - ./network-policy.yaml
   # - ./token-review.yaml # Admin Scoped, Skipped for Tenant Argo
+  # - ./rbac-tenant-aggregated.yaml # Admin Scoped, Skipped for Tenant Argo (aggregates onto cluster admin role; applied out-of-band)
   - ./limit-range.yaml
   - ./application.yaml

@@ -1,0 +1,62 @@
+# Admin-scoped: aggregates write permissions that the cluster's customized
+# `admin` ClusterRole is missing onto the `admin` role itself, so tenant
+# ArgoCD applications whose rolebinding points at `admin` can sync (and
+# server-side-apply diff) the resource types they manage.
+#
+# The cluster's customized admin role grants no write verbs on the three
+# resource types below. ArgoCD's server-side-apply dry-run needs `patch` on
+# every managed type, so the arthurvardevanyan-ci Application (this repo,
+# path tekton) was stuck in ComparisonError with every resource Unknown:
+#
+#   limitranges "default" is forbidden: User
+#   "system:serviceaccount:argocd-apps:argocd-apps-argocd-application-controller"
+#   cannot patch resource "limitranges" in API group "" in the namespace
+#   "arthurvardevanyan-ci"
+#
+# Like namespace.yaml and token-review.yaml, this is "Admin Scoped, Skipped
+# for Tenant Argo": the tenant application's service account cannot create
+# cluster-scoped resources, so this file is not wired into kustomization.yaml
+# and is applied out-of-band.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: tenant-aggregated
+  labels:
+    rbac.authorization.k8s.io/aggregate-to-admin: "true"
+rules:
+  - apiGroups:
+      - ""
+    resources:
+      - limitranges
+    verbs:
+      - get
+      - list
+      - watch
+      - create
+      - update
+      - patch
+      - delete
+  - apiGroups:
+      - generators.external-secrets.io
+    resources:
+      - quayaccesstokens
+    verbs:
+      - get
+      - list
+      - watch
+      - create
+      - update
+      - patch
+      - delete
+  - apiGroups:
+      - argoproj.io
+    resources:
+      - repositories
+    verbs:
+      - get
+      - list
+      - watch
+      - create
+      - update
+      - patch
+      - delete
