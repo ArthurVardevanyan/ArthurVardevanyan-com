@@ -10,4 +10,5 @@ resources:
   - ./network-policy.yaml
   # - ./token-review.yaml # Admin Scoped, Skipped for Tenant Argo
   - ./limit-range.yaml
+  - ./role-limitranges.yaml
   - ./application.yaml

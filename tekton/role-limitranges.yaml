@@ -1,0 +1,54 @@
+# The cluster's customized admin ClusterRole grants only get/list/watch on
+# limitranges, but ArgoCD's server-side-apply dry-run (which the tenant
+# Application runs for every tracked resource) needs patch. Without this Role
+# the arthurvardevanyan-ci Application is stuck with ComparisonError:
+#
+#   limitranges "default" is forbidden: User
+#   "system:serviceaccount:argocd-apps:argocd-apps-argocd-application-controller"
+#   cannot patch resource "limitranges" in API group "" in the namespace
+#   "arthurvardevanyan-ci"
+#
+# limitranges is the only gap: every other resource type this app tracks is
+# already covered by the admin role it binds (via the argocd RoleBinding in
+# application.yaml) — the customized admin role carries
+# pipelinesascode.tekton.dev/repositories in full, and the ESO chart's
+# external-secrets-edit ClusterRole (aggregate-to-admin) already aggregates
+# full verbs on the generators.external-secrets.io types (quyaccesstokens,
+# ...) onto admin.
+#
+# Unlike the "Admin Scoped, Skipped for Tenant Argo" files, this one is wired
+# into kustomization.yaml: Roles are namespaced and the admin role grants
+# full verbs on roles/rolebindings, so the tenant Application can sync this
+# file itself.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: argocd-limitranges
+  namespace: arthurvardevanyan-ci
+rules:
+  - apiGroups:
+      - ""
+    resources:
+      - limitranges
+    verbs:
+      - get
+      - list
+      - watch
+      - create
+      - update
+      - patch
+      - delete
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: argocd-limitranges
+  namespace: arthurvardevanyan-ci
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: argocd-limitranges
+subjects:
+  - kind: ServiceAccount
+    name: argocd-apps-argocd-application-controller
+    namespace: argocd-apps
