@@ -2,11 +2,11 @@ terraform {
   required_providers {
     google = {
       source  = "hashicorp/google"
-      version = "8.10.0"
+      version = "8.12.0"
     }
     vault = {
       source  = "hashicorp/vault"
-      version = "5.13.0"
+      version = "5.14.0"
     }
   }
 }
