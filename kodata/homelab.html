@@ -821,78 +821,33 @@
                     <p>Early 2026</p>
                     <ul>
                       <li>
-                        <b>December 11, 2025</b>: <b>Renovate</b> inception for
-                        automated dependency management.
+                        <b>Platform:</b> OKD upgrade cadence continues;
+                        <b>Knative</b> removed.
                       </li>
                       <li>
-                        <b>December 20, 2025</b>: <b>IaC Linting</b> with
-                        Checkov, ansible-lint, and yamllint.
+                        <b>CI/CD & IaC:</b> <b>Renovate</b> for automated
+                        dependency management; <b>InstallPlan Approver</b> for
+                        automated operator upgrades; IaC linting.
                       </li>
                       <li>
-                        <b>January 20, 2026</b>: OKD upgrade to
-                        <b>4.21.0-okd-scos.1</b> (GA).
+                        <b>Networking:</b> <b>Gateway API</b> becomes the
+                        ingress backbone — <b>External Gateway</b>,
+                        <b>BGP</b> load balancing, and a full rework;
+                        <b>WASM</b>
+                        inception.
                       </li>
                       <li>
-                        <b>January 23, 2026</b>: <b>WASM</b> inception and
-                        <b>External Gateway</b> with Cloudflare IP whitelisting.
+                        <b>DNS:</b> <b>Technitium DNS</b> replaces Pi-hole;
+                        <b>External DNS UniFi</b> for automatic record
+                        management.
                       </li>
+                      <li><b>Security:</b> <b>Coraza WAF</b> inception.</li>
                       <li>
-                        <b>January 23, 2026</b>: <b>BGP</b> for Gateway API load
-                        balancing.
+                        <b>Databases & Registry:</b>
+                        <b>CloudNative-PG</b> migration;
+                        <b>Docker Registry</b> inception.
                       </li>
-                      <li>
-                        <b>January 31, 2026</b>: ArgoCD <b>Shallow Clone</b> for
-                        faster syncs.
-                      </li>
-                      <li>
-                        <b>February 12, 2026</b>:
-                        <b>Vertical Pod Autoscaler (VPA)</b> inception.
-                      </li>
-                      <li>
-                        <b>February 13, 2026</b>: OKD upgrade to <b>4.22</b>.
-                      </li>
-                      <li>
-                        <b>February 15, 2026</b>: <b>Technitium DNS</b>
-                        inception, replacing Pi-hole. Clustering and VLAN
-                        integration.
-                      </li>
-                      <li>
-                        <b>February 15, 2026</b>:
-                        <b>External DNS UniFi</b> inception for automatic DNS
-                        record management.
-                      </li>
-                      <li>
-                        <b>February 23, 2026</b>: <b>MetalLB</b> revived,
-                        <b>Coraza WAF</b> prep.
-                      </li>
-                      <li>
-                        <b>February 25, 2026</b>: <b>Coraza WAF</b> inception.
-                      </li>
-                      <li>
-                        <b>March 4, 2026</b>: <b>Wire-Tap</b> inception for
-                        network traffic inspection.
-                      </li>
-                      <li>
-                        <b>March 6, 2026</b>: <b>CloudNative-PG</b> migration
-                        from Crunchy Postgres.
-                      </li>
-                      <li>
-                        <b>March 12, 2026</b>: <b>Docker Registry</b> inception,
-                        Renovate switch to <b>GitHub App</b>.
-                      </li>
-                      <li><b>April 2, 2026</b>: <b>Gateway API</b> rework.</li>
-                      <li>
-                        <b>April 5, 2026</b>: <b>InstallPlan Approver</b> for
-                        automated OLM operator upgrades.
-                      </li>
-                      <li><b>May 8, 2026</b>: <b>Knative</b> removed.</li>
-                      <li>
-                        <b>May 11, 2026</b>: OKD upgrade to <b>4.22.0</b> (GA).
-                      </li>
-                      <li>
-                        <b>May 18, 2026</b>: <b>AI agent skills</b> and
-                        <b>Fedora Snapdragon laptop</b> inception.
-                      </li>
+                      <li><b>AI:</b> <b>AI agent skills</b> adoption.</li>
                     </ul>
                   </li>
                   <li>
@@ -900,118 +855,67 @@
                     <p>Mid 2026</p>
                     <ul>
                       <li>
-                        <b>July 30, 2026</b>: <b>git-clift</b> semantic releaser
-                        inception, <b>Service Mesh</b> removed.
-                      </li>
-                      <li>
-                        <b>July 31, 2026</b>:
+                        <b>CI/CD:</b>
                         <a href="k8s_gitops_ci.html"><b>gitops-ci</b></a>
-                        inception, a single Go binary replacing the multi-task
-                        Tekton CI.
+                        inception — a single Go binary replacing the multi-task
+                        Tekton CI; <b>git-clift</b> semantic releaser.
                       </li>
                       <li>
-                        <b>August 11, 2026</b>: <b>Intel Arc B70</b> inception,
-                        LLM inference replacing NVIDIA.
+                        <b>AI & LLM:</b> <b>Intel Arc</b> GPUs inception, LLM
+                        inference replacing NVIDIA; self-hosted LLM stack with
+                        <b>LiteLLM</b>, <b>llama-swap</b>, <b>Open WebUI</b>,
+                        and <b>SearXNG</b>; chat models migrated to <b>vLLM</b>.
                       </li>
                       <li>
-                        <b>August 14, 2026</b>:
-                        <b>Dual Intel Arc Pro B70</b> upgrade with
-                        <b>LiteLLM</b>, <b>llama-swap</b>, <b>Open WebUI</b> and
-                        <b>SearXNG</b>.
-                      </li>
-                      <li>
-                        <b>August 21, 2026</b>: <b>OIDC CLI (PKCE)</b> and
-                        <b>NetObserv Loki</b> re-inception.
-                      </li>
-                      <li>
-                        <b>August 23, 2026</b>: <b>KubeVirt on GPU node</b> and
+                        <b>Virtualization:</b> <b>KubeVirt</b> on GPU nodes with
                         cross-CPU live migration.
-                      </li>
-                      <li>
-                        <b>August 24, 2026</b>: <b>GPU power tuning</b> and LLM
-                        security hardening.
-                      </li>
-                      <li>
-                        <b>September 10, 2026</b>: Chat models migrated to
-                        <b>vLLM XPU</b>.
                       </li>
                     </ul>
                   </li>
                   <li>
-                    <h5>OKD 5.0</h5>
+                    <h5>OKD 5.0 &amp; Stabilization</h5>
                     <p>Late 2026</p>
                     <ul>
                       <li>
-                        <b>September 12, 2026</b>: <b>Ceph 1.20</b> operator
-                        upgrade.
+                        <b>Platform:</b> OKD upgraded to <b>5.0</b>; edge
+                        expansion with the <b>DC2 MicroShift cluster</b> and
+                        native worker provisioning via <b>metal3 + iPXE</b>.
                       </li>
                       <li>
-                        <b>September 17, 2026</b>: OKD upgrade to <b>5.0</b>.
-                      </li>
-                      <li>
-                        <b>September 21, 2026</b>:
-                        <b>media-ingest</b> GPU-accelerated AV1 video ingestion
-                        pipeline.
-                      </li>
-                      <li>
-                        <b>October 6, 2026</b>: ArgoCD migrated to the
+                        <b>GitOps:</b> ArgoCD migrated to the
                         <b>Red Hat OpenShift GitOps Operator</b>.
                       </li>
                       <li>
-                        <b>October 20, 2026</b>: Per-app Gateway
-                        <b>ListenerSets</b>.
+                        <b>Supply Chain:</b> <b>Tekton Chains</b> image signing
+                        and SBOM; <b>Gitea GPG</b> commit signing.
                       </li>
                       <li>
-                        <b>October 22, 2026</b>: <b>Tekton Chains</b> image
-                        signing and SBOM.
+                        <b>AI:</b> <b>OpenShift Lightspeed</b> agentic runtime;
+                        <b>OpenShift MCP Server</b>;
+                        <b>GitOps AI</b> troubleshooting;
+                        <b>LLM self-service onboarding</b> via the
+                        <b>ai-gateway</b>.
                       </li>
                       <li>
-                        <b>October 23, 2026</b>: Native worker provisioning via
-                        <b>metal3 + iPXE</b>.
+                        <b>Security:</b> <b>Kyverno</b> retired in favor of
+                        in-tree <b>MutatingAdmissionPolicy</b>;
+                        <b>StackRox</b> migrated to the
+                        <b>stackrox-operator</b>; Tekton hardened with
+                        <b>restricted-v2</b>.
                       </li>
                       <li>
-                        <b>October 27, 2026</b>: <b>MicroShift BootC</b> image
-                        and <b>Gitea GPG</b> commit signing.
+                        <b>DNS:</b> <b>Sable DNS</b> replaces Technitium;
+                        <b>Anycast DNS VIP</b> via BGP.
                       </li>
                       <li>
-                        <b>November 1, 2026</b>:
-                        <b>DC2 MicroShift cluster</b> inception.
+                        <b>Slimming:</b> major sweep — <b>Longhorn</b>,
+                        <b>Eclipse Che</b>, <b>AWX</b>, <b>NetBox</b>,
+                        <b>Traefik</b>, <b>Loki</b>, <b>Pi-hole</b>,
+                        <b>Knative</b>, <b>Service Mesh</b>, <b>MongoDB</b>, and
+                        more retired; <b>Ceph</b> remains as the sole storage
+                        backend.
                       </li>
-                      <li>
-                        <b>November 4, 2026</b>:
-                        <b>OpenShift Lightspeed</b> agentic runtime.
-                      </li>
-                      <li>
-                        <b>November 6, 2026</b>:
-                        <b>OpenShift MCP Server</b> deployed via Helm-kustomize,
-                        exposed through Gateway API with <b>Zitadel</b> OIDC
-                        (PKCE).
-                      </li>
-                      <li>
-                        <b>November 9, 2026</b>:
-                        <b>Advanced Cluster Security</b> upgraded to
-                        <b>5.0</b> with the ACS ConsolePlugin; Open WebUI
-                        connected to external MCP servers.
-                      </li>
-                      <li>
-                        <b>November 10, 2026</b>: <b>Kyverno</b> retired —
-                        policies converted to in-tree
-                        <b>MutatingAdmissionPolicy</b>; Perses dashboards served
-                        by the Observability Operator.
-                      </li>
-                      <li>
-                        <b>November 11, 2026</b>: Platform slimmed —
-                        <b>Longhorn</b>, <b>Eclipse Che</b>, <b>UDI</b>, and the
-                        Container Security (Clair) operator retired, leaving
-                        <b>Ceph</b> as the sole storage backend.
-                      </li>
-                      <li>
-                        <b>November 12, 2026</b>: Control-plane &amp; GPU tuning
-                        — etcd <b>controlPlaneHardwareSpeed: Slower</b> for
-                        DRAM-less master SSDs, the
-                        <b>gpu-power-manager</b> DaemonSet for Intel Arc power
-                        limits, and NetObserv/MetalLB reconciliation fixes.
-                      </li>
+                      <li><b>Hardware:</b> <b>gpu-1</b> hardware refresh.</li>
                     </ul>
                   </li>
                 </ul>
