@@ -209,8 +209,8 @@
                   on-premise infrastructure, evolving from legacy virtualization
                   to a sophisticated, fully automated Cloud-Native platform.
                   Spearheaded the migration to Kubernetes (OKD/OpenShift),
-                  implementing GitOps practices, Zero Trust security, and
-                  full-stack observability.
+                  implementing GitOps practices, Zero Trust security, full-stack
+                  observability, and AI-assisted operations.
                 </p>
                 <br />
                 <div class="row">
@@ -225,15 +225,22 @@
                       </li>
                       <li>
                         <strong>GitOps Implementation:</strong> Established a
-                        declarative delivery model using ArgoCD for continuous
-                        deployment and Tekton for CI pipelines, integrating with
-                        self-hosted Gitea, Quay, and a private Docker registry.
+                        declarative delivery model using ArgoCD (Red Hat GitOps
+                        Operator) for continuous deployment and gitops-ci for CI
+                        pipelines, integrating with self-hosted Gitea, Quay, and
+                        a private Docker registry.
                       </li>
                       <li>
                         <strong>Cluster Management:</strong> Managed full
                         lifecycle of bare-metal clusters (IPI/SNO), including
                         automated provisioning, scaling, and seamless upgrades
                         (up to OKD 5.0).
+                      </li>
+                      <li>
+                        <strong>AI-Assisted Operations:</strong> Adopted agentic
+                        operations with OpenShift Lightspeed, the OpenShift MCP
+                        Server, GitOps AI troubleshooting, and pr-agent AI code
+                        review.
                       </li>
                     </ul>
                   </div>
@@ -265,14 +272,14 @@
                     <ul>
                       <li>
                         <strong>Advanced Networking:</strong> Implemented
-                        OVN-K8s, MetalLB, Gateway API, and Istio Service Mesh
-                        for complex traffic management and ingress control.
+                        OVN-K8s, MetalLB, and Gateway API with BGP for complex
+                        traffic management and ingress control.
                       </li>
                       <li>
                         <strong>Zero Trust Security:</strong> Enforced security
-                        policies using Kyverno, Stackrox, and NetworkPolicies.
-                        Managed identity and access via Zitadel (OIDC) and
-                        Vault.
+                        policies using in-tree MutatingAdmissionPolicy,
+                        StackRox, and NetworkPolicies. Managed identity and
+                        access via Zitadel (OIDC) and Vault.
                       </li>
                       <li>
                         <strong>Edge Networking:</strong> Configured pfSense,
@@ -287,12 +294,13 @@
                       <li>
                         <strong>Full-Stack Monitoring:</strong> Built
                         comprehensive observability pipelines using Prometheus,
-                        Grafana, Loki, and VictoriaMetrics for metrics and logs.
+                        Grafana, VictoriaMetrics, and Perses for metrics and
+                        dashboards.
                       </li>
                       <li>
                         <strong>Performance Tuning:</strong> Implemented Network
-                        Observability, Power Monitoring, and Dragonfly for
-                        efficient image distribution.
+                        Observability and Dragonfly for efficient image
+                        distribution.
                       </li>
                       <li>
                         <strong>Resiliency:</strong> Designed backup and
@@ -319,29 +327,30 @@
                     GitLab CI, GitHub Actions.
                   </li>
                   <li>
-                    <strong>Storage:</strong> Ceph (ODF 1.20), Rook, MinIO,
-                    Longhorn, TrueNAS (ZFS), UNAS.
+                    <strong>Storage:</strong> Ceph (v20 Tentacle), Rook, MinIO,
+                    TrueNAS (ZFS), UNAS.
                   </li>
                   <li>
                     <strong>Databases:</strong> CloudNative-PG, PostgreSQL,
-                    MongoDB, Dragonfly (Redis).
+                    Dragonfly (Redis).
                   </li>
                   <li>
-                    <strong>Networking:</strong> Istio, Traefik, MetalLB,
-                    OVN-K8s, pfSense, Gateway API, BGP, Technitium DNS.
+                    <strong>Networking:</strong> MetalLB, OVN-K8s, UniFi,
+                    Gateway API, BGP, Sable DNS.
                   </li>
                   <li>
                     <strong>Security & Identity:</strong> Zitadel (OIDC), Vault,
-                    Kyverno, Coraza WAF, NetworkPolicies.
+                    MutatingAdmissionPolicy, Coraza WAF, NetworkPolicies.
                   </li>
                   <li>
-                    <strong>Observability:</strong> Prometheus, Grafana, Loki,
-                    VictoriaMetrics, Stackrox.
+                    <strong>Observability:</strong> Prometheus, Grafana, Perses,
+                    VictoriaMetrics, StackRox.
                   </li>
                   <li>
                     <strong>AI & LLM:</strong> LiteLLM, llama-swap, llama.cpp,
-                    vLLM (Intel XPU), Open WebUI, SearXNG, Intel Arc Pro B70
-                    GPUs.
+                    vLLM (Intel XPU), xe-serve, Open WebUI, SearXNG, Intel Arc
+                    Pro B70 GPUs. Models: Qwen4-35B-A3B (local), Kimi K3.1 Pro
+                    (hosted).
                   </li>
                   <li><strong>Languages:</strong> Python, Bash, Go.</li>
                 </ul>
