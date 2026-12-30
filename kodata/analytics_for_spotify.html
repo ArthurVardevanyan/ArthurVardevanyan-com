@@ -1,0 +1,829 @@
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+  <!--<![endif]-->
+
+  <head>
+    <meta charset="utf-8" />
+    <link rel="shortcut icon" href="img/favicon.ico" />
+    <link
+      rel="canonical"
+      href="https://www.arthurvardevanyan.com/analytics_for_spotify.html"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Analytics for Spotify</title>
+    <meta
+      name="description"
+      content="A self-hosted Spotify listening history tracker with real-time monitoring, historical import, and comprehensive analytics."
+    />
+    <!--Volton Template	http://www.templatemo.com/tm-441-volton        -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/font-awesome.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/templatemo-style.css" />
+
+    <script src="js/vendor/modernizr-2.6.2.min.js"></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=UA-59427626-2"
+    ></script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "UA-59427626-2");
+    </script>
+  </head>
+
+  <body>
+    <a href="#" id="scroll" style="display: none"><span></span></a>
+
+    <!--[if lt IE 7]>
+      <p class="browsehappy">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="http://browsehappy.com/">upgrade your browser</a> to improve
+        your experience.
+      </p>
+    <![endif]-->
+
+    <div class="responsive-header visible-xs visible-sm">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="top-section">
+              <div class="profile-image">
+                <img
+                  src="img/spotify/spotify_logo.png"
+                  alt="Analytics for Spotify"
+                />
+              </div>
+              <div class="profile-content">
+                <h3 class="profile-title">Arthur Vardevanyan</h3>
+                <p class="profile-description">
+                  Analytics for Spotify - Self-Hosted Listening History &
+                  Analytics
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="toggle-menu"><i class="fa fa-bars"></i></a>
+        <div class="main-navigation responsive-menu">
+          <ul>
+            <li>
+              <a href="index.html"><i class="fa fa-home"></i>Home</a>
+            </li>
+            <li>
+              <a href="homelab.html"><i class="fas fa-server"></i>HomeLab</a>
+            </li>
+            <li>
+              <a href="k8s_gitops_ci.html"
+                ><i class="fas fa-code-branch"></i>k8s-gitops-ci</a
+              >
+            </li>
+            <li class="active">
+              <a href="#top"
+                ><i class="fab fa-spotify"></i>Analytics for Spotify</a
+              >
+            </li>
+            <li>
+              <a href="cpd_ap.html"
+                ><i class="fa fa-print"></i>Automated Printing</a
+              >
+            </li>
+          </ul>
+          <hr />
+          <br />
+          <ul class="navigation">
+            <li>
+              <a href="#overview"><i class="fa fa-user"></i>Overview</a>
+            </li>
+            <li>
+              <a href="#github"><i class="fab fa-github"></i>Github</a>
+            </li>
+            <li>
+              <a href="#screenshots"
+                ><i class="fa fa-desktop"></i>Screenshots</a
+              >
+            </li>
+            <li>
+              <a href="#timeline"><i class="far fa-clock"></i>Timeline</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- SIDEBAR -->
+    <div class="sidebar-menu hidden-xs hidden-sm">
+      <div class="top-section">
+        <div class="profile-image">
+          <img src="img/spotify/spotify_logo.png" alt="Analytics for Spotify" />
+        </div>
+        <h3 class="profile-title">Arthur Vardevanyan</h3>
+        <p class="profile-description">
+          Analytics for Spotify - Self-Hosted Listening History & Analytics
+        </p>
+      </div>
+      <!-- top-section -->
+      <div class="main-navigation">
+        <ul>
+          <li>
+            <a href="index.html"><i class="fa fa-home"></i>Home</a>
+          </li>
+          <li>
+            <a href="homelab.html"><i class="fas fa-server"></i>HomeLab</a>
+          </li>
+          <li>
+            <a href="k8s_gitops_ci.html"
+              ><i class="fas fa-code-branch"></i>k8s-gitops-ci</a
+            >
+          </li>
+          <li class="active">
+            <a href="#top"
+              ><i class="fab fa-spotify"></i>Analytics for Spotify</a
+            >
+          </li>
+          <li>
+            <a href="cpd_ap.html"
+              ><i class="fa fa-print"></i>Automated Printing</a
+            >
+          </li>
+        </ul>
+        <hr />
+        <br />
+        <br />
+        <ul class="navigation">
+          <li>
+            <a href="#overview"><i class="fa fa-user"></i>Overview</a>
+          </li>
+          <li>
+            <a href="#github"><i class="fab fa-github"></i>Github</a>
+          </li>
+          <li>
+            <a href="#screenshots"><i class="fa fa-desktop"></i>Screenshots</a>
+          </li>
+          <li>
+            <a href="#timeline"><i class="far fa-clock"></i>Timeline</a>
+          </li>
+        </ul>
+      </div>
+      <!-- .main-navigation -->
+      <div class="social-icons">
+        <ul>
+          <!-- <li><a href="#"><i class="fa fa-twitter"></i></a></li> -->
+          <li>
+            <a href="https://www.youtube.com/c/arthurvardevanyan"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/arthurvardevanyan/"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </li>
+          <li>
+            <a href="https://github.com/ArthurVardevanyan"
+              ><i class="fab fa-github"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+      <!-- .social-icons -->
+    </div>
+    <!-- .sidebar-menu -->
+    <div class="banner-spotify" id="top">
+      <div class="banner-overlay"></div>
+      <div class="welcome-text">
+        <h2>Analytics for Spotify</h2>
+        <h5>Self-Hosted Listening History & Analytics</h5>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+      <div class="fluid-container">
+        <div class="content-wrapper">
+          <!-- overview -->
+          <div class="page-section" id="overview">
+            <div class="row">
+              <div class="col-md-12">
+                <h4 class="widget-title">Overview</h4>
+                <p>
+                  A self-hosted Last.FM alternative for keeping track of your
+                  Spotify history. Built on Django, it monitors
+                  <em>when, what, and how often</em> you listen to songs — in
+                  real time or from Spotify's Extended Streaming History — and
+                  turns it into leaderboards, temporal charts, and distribution
+                  metrics. It also watches your playlists and flags songs that
+                  have been removed and are no longer playable.
+                </p>
+                <h5>Highlights</h5>
+                <ul>
+                  <li>
+                    <strong>Real-time & historical tracking:</strong> currently
+                    playing (5s poll) or recently played (20min poll), plus bulk
+                    import of all-time history.
+                  </li>
+                  <li>
+                    <strong>Multi-user by design:</strong> distributed
+                    background workers with automatic load balancing and
+                    heartbeat-based failure recovery.
+                  </li>
+                  <li>
+                    <strong>Intelligent duplicate detection:</strong> a 3-phase
+                    strategy (exact timestamp → 7.5min window → time-bucketed
+                    sequential context) that is 90–95% faster than naive
+                    comparison.
+                  </li>
+                  <li>
+                    <strong>Analytics:</strong> play-count leaderboards,
+                    hour-of-day and date patterns, and Chart.js visualizations
+                    with time-range filtering.
+                  </li>
+                  <li>
+                    <strong>Public stats:</strong> a shared homepage with
+                    aggregated stats across all users.
+                  </li>
+                  <li>
+                    <strong>Dark/light theme:</strong> auto-detection with
+                    manual toggle and persistence.
+                  </li>
+                </ul>
+                <br />
+                <div class="row">
+                  <div class="col-md-6">
+                    <h5>Architecture</h5>
+                    <ul>
+                      <li>
+                        <strong>Django backend:</strong> 32 REST API endpoints,
+                        Spotify OAuth management with automatic token refresh,
+                        and historical import.
+                      </li>
+                      <li>
+                        <strong>Background workers:</strong> playlist scanner
+                        (daily), history monitor (20min), realtime monitor (5s),
+                        and song ID updater — created and killed per user, with
+                        keep-alive and failure detection.
+                      </li>
+                      <li>
+                        <strong>Frontend:</strong> static HTML/JS with Chart.js
+                        and DataTables.
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <h5>Deployment</h5>
+                    <ul>
+                      <li>
+                        <strong>Kubernetes/OpenShift:</strong> production-ready
+                        with NetworkPolicy, security context, and read-only root
+                        filesystem.
+                      </li>
+                      <li>
+                        <strong>GitOps:</strong> deployed via ArgoCD with the
+                        External Secrets Operator.
+                      </li>
+                      <li>
+                        <strong>Database:</strong> PostgreSQL on CloudNativePG.
+                      </li>
+                      <li>
+                        <strong>Container:</strong> multi-stage build with
+                        dedicated base-builder/base-runtime images for a
+                        smaller, hardened runtime.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <br />
+                <h4 class="widget-title">Technology Stack</h4>
+                <ul>
+                  <li>
+                    <strong>Language:</strong> Python (Django), vanilla JS
+                    frontend.
+                  </li>
+                  <li>
+                    <strong>Data:</strong> PostgreSQL, Chart.js, DataTables.
+                  </li>
+                  <li>
+                    <strong>Platform:</strong> Kubernetes (OpenShift), ArgoCD
+                    GitOps, Tekton CI/CD, Renovate.
+                  </li>
+                  <li>
+                    <strong>API:</strong> Spotify Web API (OAuth, currently
+                    playing, recently played, extended history).
+                  </li>
+                </ul>
+                <hr />
+              </div>
+            </div>
+            <!-- #overview -->
+          </div>
+
+          <div class="page-section" id="github">
+            <div class="col-md-12">
+              <div class="row">
+                <h4 class="widget-title">GitHub</h4>
+                <a
+                  href="https://github.com/ArthurVardevanyan/Analytics-for-Spotify"
+                  >https://github.com/ArthurVardevanyan/Analytics-for-Spotify</a
+                >
+                <br />
+                <br />
+                <h5>Documentation</h5>
+                <ul>
+                  <li>
+                    <a
+                      href="https://github.com/ArthurVardevanyan/Analytics-for-Spotify/blob/main/docs/ARCHITECTURE.md"
+                      >ARCHITECTURE.md</a
+                    >
+                    — system design, worker management, data flow,
+                    authentication, duplicate detection algorithm
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/ArthurVardevanyan/Analytics-for-Spotify/blob/main/docs/API.md"
+                      >API.md</a
+                    >
+                    — all 32 endpoints with request/response examples, error
+                    codes, pagination
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/ArthurVardevanyan/Analytics-for-Spotify/blob/main/docs/references.md"
+                      >references.md</a
+                    >
+                    — table structures, relationships, constraints
+                  </li>
+                </ul>
+                <br />
+              </div>
+            </div>
+          </div>
+          <hr />
+          <br />
+          <div class="page-section" id="screenshots">
+            <div class="row">
+              <div class="col-md-12">
+                <h4 class="widget-title">Screenshots</h4>
+                <p>Analytics for Spotify Screenshots.</p>
+                <div class="row projects-holder">
+                  <p>Click on an Image to Expand it</p>
+                  <div class="col-md-4 col-sm-6">
+                    <div class="project-item">
+                      <img
+                        class="asyncImage img"
+                        id="img1"
+                        src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifySample.png"
+                        data-src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifySample.png"
+                        alt="Analytics Dashboard"
+                      />
+                      <div id="modal1" class="modal">
+                        <div class="modal-content">
+                          <img class="model-content-img" id="img01" />
+                        </div>
+                        <div class="caption" id="caption1"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 col-sm-6">
+                    <div class="project-item">
+                      <img
+                        class="asyncImage img"
+                        id="img2"
+                        src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifyHomePageSample.png"
+                        data-src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifyHomePageSample.png"
+                        alt="Public Stats Homepage"
+                      />
+                      <div id="modal2" class="modal">
+                        <div class="modal-content">
+                          <img class="model-content-img" id="img02" />
+                        </div>
+                        <div class="caption" id="caption2"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 col-sm-6">
+                    <div class="project-item">
+                      <img
+                        class="asyncImage img"
+                        id="img3"
+                        src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifyHistorical.png"
+                        data-src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifyHistorical.png"
+                        alt="Historical Data Import"
+                      />
+                      <div id="modal3" class="modal">
+                        <div class="modal-content">
+                          <img class="model-content-img" id="img03" />
+                        </div>
+                        <div class="caption" id="caption3"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 col-sm-6">
+                    <div class="project-item">
+                      <img
+                        class="asyncImage img"
+                        id="img4"
+                        src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/SongPlayPlaylistDistribution.png"
+                        data-src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/SongPlayPlaylistDistribution.png"
+                        alt="Song Play Distribution by Playlist"
+                      />
+                      <div id="modal4" class="modal">
+                        <div class="modal-content">
+                          <img class="model-content-img" id="img04" />
+                        </div>
+                        <div class="caption" id="caption4"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 col-sm-6">
+                    <div class="project-item">
+                      <img
+                        class="asyncImage img"
+                        id="img5"
+                        src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/DatabaseStructure.png"
+                        data-src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/DatabaseStructure.png"
+                        alt="Database Structure"
+                      />
+                      <div id="modal5" class="modal">
+                        <div class="modal-content">
+                          <img class="model-content-img" id="img05" />
+                        </div>
+                        <div class="caption" id="caption5"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 col-sm-6">
+                    <div class="project-item">
+                      <img
+                        class="asyncImage img"
+                        id="img6"
+                        src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/GitLab_Pipeline.png"
+                        data-src="https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/GitLab_Pipeline.png"
+                        alt="CI Pipeline"
+                      />
+                      <div id="modal6" class="modal">
+                        <div class="modal-content">
+                          <img class="model-content-img" id="img06" />
+                        </div>
+                        <div class="caption" id="caption6"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr />
+          <!-- TimeLine  -->
+          <div class="page-section" id="timeline">
+            <div class="row">
+              <div class="col-md-12">
+                <h4 class="widget-title">Timeline / Process</h4>
+                <p>
+                  For more detailed and up to date information check:
+                  <a
+                    href="https://github.com/ArthurVardevanyan/Analytics-for-Spotify/blob/main/CHANGELOG.md"
+                    >CHANGELOG</a
+                  >
+                </p>
+                <ul class="timeline">
+                  <li>
+                    <h5>Inception — From Script to Django</h5>
+                    <p>March – June 2020</p>
+                    <p>
+                      The project began as a script-based tool for tracking
+                      Spotify listening history, then pivoted to a proper web
+                      application within weeks.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>March 2020:</strong> Initial commit — pull all
+                        songs from playlists into a database, hourly graphs,
+                        local files support, and a threaded checker for
+                        unplayable playlist songs.
+                      </li>
+                      <li>
+                        <strong>April 2020:</strong> <strong>Django</strong>
+                        inception, replacing the script architecture — web-based
+                        login, multi-user support, userID hashing with salt, and
+                        encryption for stored user caches.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Python, Django, SQLite,
+                        Chart.js frontend.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Restructure & ORM Migration</h5>
+                    <p>February – April 2021</p>
+                    <p>
+                      A cleanup era: the project was renamed, reorganized, and
+                      migrated off raw SQL onto the Django ORM.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>February – March 2021:</strong>
+                        <strong>Project rename</strong> (SpotifyAnalytics →
+                        Analytics for Spotify), folder restructure, and an
+                        encryption code purge.
+                      </li>
+                      <li>
+                        <strong>April 2021:</strong>
+                        <strong>Transition from raw SQL to Django models</strong
+                        >, with foreign-key cleanup and a song ID updater thread
+                        for Spotify's server-side ID changes.
+                      </li>
+                      <li>
+                        <strong>April 2021:</strong>
+                        <strong>GitHub Actions</strong>
+                        introduced, plus Coveralls code coverage.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Django ORM, GitHub Actions,
+                        Coveralls.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Docker & the First CI/CD</h5>
+                    <p>June – September 2021</p>
+                    <p>
+                      Containerization and continuous integration arrived,
+                      alongside the worker architecture that still defines the
+                      app's scaling model.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>June 2021:</strong>
+                        <strong>Docker</strong> setup with
+                        <strong>GitLab CE CI/CD</strong>, external database
+                        support, and per-branch image tags.
+                      </li>
+                      <li>
+                        <strong>July – August 2021:</strong>
+                        <strong>Worker database</strong> and worker ID tracker —
+                        workers can be created and killed, displayed per user,
+                        and prevented from double-booking the same user;
+                        <strong>keep alive</strong> support added.
+                      </li>
+                      <li>
+                        <strong>September 2021:</strong> Content filtering —
+                        podcasts and ads ignored in tracking; timezone bugfixes
+                        for the daily/hourly charts.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Docker, GitLab CI/CD, worker
+                        threads.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Kubernetes & Security Hardening</h5>
+                    <p>October – December 2021</p>
+                    <p>
+                      Deployment moved to Kubernetes, and the security posture
+                      was hardened across the stack.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>October 2021:</strong>
+                        <strong>Kubernetes configs</strong> added, alongside
+                        secret detection and SAST scanning in the pipeline.
+                      </li>
+                      <li>
+                        <strong>November 2021:</strong> Hardening —
+                        <strong>prevent running as root</strong>,
+                        <strong>read-only root filesystem</strong>, liveness
+                        probes, configmap → secret migration, and removal of
+                        <code>django.contrib.auth</code>/<code>messages</code>
+                        in favor of purpose-built auth.
+                      </li>
+                      <li>
+                        <strong>December 2021:</strong>
+                        <strong>CSRF support</strong> (cookies, origins), GitLab
+                        IaC scanner, JavaScript linting, and test coverage moved
+                        from Nose to Coverage.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Kubernetes, GitLab SAST/IaC,
+                        CSRF protection.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Tekton CI/CD</h5>
+                    <p>January – October 2022</p>
+                    <p>
+                      CI/CD migrated from GitLab to <strong>Tekton</strong> with
+                      Pipelines-as-Code-style webhook triggers, and the codebase
+                      got its first real documentation.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>May 2022:</strong>
+                        <strong>Tekton CI/CD inception</strong> — git webhook
+                        triggers, deployment pipelines, Vault configuration, and
+                        a switch to cluster tasks with namespace resource
+                        quotas.
+                      </li>
+                      <li>
+                        <strong>June – July 2022:</strong> Workers fully
+                        converted from SQL to ORM; deployment branch definitions
+                        and auth-redirect fixes; base image moved to Python
+                        3.10.
+                      </li>
+                      <li>
+                        <strong>October 2022:</strong>
+                        <strong>Code documentation</strong> pass across
+                        setup.py, the Spotify backend, and the monitoring
+                        backend.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Tekton, Vault, Kubernetes.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Knative & Dependency Automation</h5>
+                    <p>November – December 2023</p>
+                    <p>
+                      The app explored serverless deployment and started
+                      automating its dependency hygiene.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>November 2023:</strong>
+                        <strong>Knative</strong> manifests created for
+                        serverless deployment; PR pipeline added;
+                        <strong>Dependabot</strong> configured; CodeQL workflow
+                        updated.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Knative, Dependabot, CodeQL.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>GitOps & PostgreSQL</h5>
+                    <p>January – December 2024</p>
+                    <p>
+                      Deployment became fully GitOps-driven, and the database
+                      moved to PostgreSQL.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>February 2024:</strong> <strong>ArgoCD</strong>
+                        adoption and a switch to the
+                        <strong>External Secrets Operator</strong>.
+                      </li>
+                      <li>
+                        <strong>April – November 2024:</strong> Workload
+                        Identity Federation registry push tokens, Pi-hole DNS
+                        integration, ArgoCD notifications, and Knative
+                        queue-proxy fixes.
+                      </li>
+                      <li>
+                        <strong>December 2024:</strong>
+                        <strong>PostgreSQL</strong> switch;
+                        <strong>Clair</strong>
+                        image scanning inception; Quay short-lived auth;
+                        Chart.js line-tension smoothing.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> ArgoCD, External Secrets
+                        Operator, PostgreSQL, Clair, Quay.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>SNO, Vault Removal & Storage Evolution</h5>
+                    <p>March – September 2025</p>
+                    <p>
+                      The deployment adapted to the homelab's shift to
+                      single-node and edge topologies, and secrets moved out of
+                      the pipeline.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>March 2025:</strong>
+                        <strong>SNO (Single Node OpenShift) support</strong>;
+                        <strong
+                          >Vault dependency removed from the pipeline</strong
+                        >.
+                      </li>
+                      <li>
+                        <strong>April – May 2025:</strong> CI namespace
+                        separation and network policies; deploy auth switched to
+                        the <strong>short-lived token API</strong>.
+                      </li>
+                      <li>
+                        <strong>August – September 2025:</strong> Postgres/MinIO
+                        <strong>backup target switches</strong>, MinIO UNAS
+                        gateway for OKD, and the Postgres microshift switch with
+                        storage updates.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Single Node OpenShift, MinIO,
+                        short-lived tokens.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Renovate & UX Overhaul</h5>
+                    <p>December 2025 – February 2026</p>
+                    <p>
+                      Dependency management was consolidated under Renovate, and
+                      the frontend got its largest feature push to date.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>December 2025:</strong>
+                        <strong>Renovate configured</strong> — dependency waves
+                        (including a major Django upgrade) replaced ad-hoc
+                        Dependabot bumps.
+                      </li>
+                      <li>
+                        <strong>February 2026:</strong>
+                        <strong>Dashboard home page</strong> with global
+                        aggregated stats, <strong>night mode</strong>
+                        (light/dark/auto with persistence),
+                        <strong>historical data upload support</strong>,
+                        multi-stage base image, and a
+                        <strong>docs site inception</strong> (API, architecture,
+                        references).
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> Renovate, Chart.js,
+                        multi-stage builds.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>CNPG & Gateway API</h5>
+                    <p>March – October 2026</p>
+                    <p>
+                      The database platform converged on CloudNativePG, and
+                      ingress migrated to the Kubernetes Gateway API.
+                    </p>
+                    <ul>
+                      <li>
+                        <strong>March – May 2026:</strong>
+                        <strong>CloudNativePG conversion</strong> with HA fixes;
+                        <strong>Knative dropped</strong> for the internal
+                        deployment.
+                      </li>
+                      <li>
+                        <strong>August – October 2026:</strong> Postgres tuning
+                        — <code>wal_keep_size</code> increases and an 8Gi WAL
+                        storage PVC resize.
+                      </li>
+                      <li>
+                        <strong>October 2026:</strong>
+                        <strong>Gateway API migration</strong> — per-app
+                        ListenerSets and Certificates, listener-set-only
+                        HTTPRoutes, and a dedicated external namespace with
+                        gateway tenancy.
+                      </li>
+                      <li>
+                        <strong>October 2026:</strong>
+                        <strong>DB/token resilience</strong> for worker loops
+                        and the thread registry; refresh-token crash fix making
+                        artist linking resilient to revoked tokens.
+                      </li>
+                      <li>
+                        <strong>Key Tech:</strong> CloudNativePG, Gateway API,
+                        ListenerSets.
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <br />
+          <div class="row" id="footer">
+            <div class="col-md-12 text-center"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="js/min/plugins.min.js"></script>
+    <script src="js/min/main.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/analytics_img.js"></script>
+  </body>
+</html>
