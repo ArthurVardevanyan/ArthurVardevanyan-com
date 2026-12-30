@@ -675,10 +675,11 @@ h3.profile-title {
 .banner-spotify {
   padding: 175px 80px;
   position: relative;
-  background: url("https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifyHomePageSample.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+  background-color: #191414;
+  background-image: url("https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/webFrontend/favicon.ico");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 72px 72px;
   z-index: 2;
 }
 .banner-overlay {
