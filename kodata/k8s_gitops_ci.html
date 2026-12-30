@@ -1002,17 +1002,11 @@ k8s-gitops-ci build-yaml --app my-app --cluster my-cluster</code></pre>
                         <strong>September 2026:</strong>
                         <strong>GitLab CI support</strong> through an explicit
                         <code>--forge</code> flag and
-                        <code>glab</code> integration.
-                      </li>
-                      <li>
-                        <strong>September 2026:</strong> A
+                        <code>glab</code> integration. A
                         <strong>Containerfile</strong> based on Red Hat UBI 10
-                        Minimal for distribution as a container image.
-                      </li>
-                      <li>
-                        <strong>September 2026:</strong> Image building moves
-                        from Tekton to GitHub Actions, publishing a multi-arch
-                        index to GHCR.
+                        Minimal for distribution as a container image. Image
+                        building moves from Tekton to GitHub Actions, publishing
+                        a multi-arch index to GHCR.
                       </li>
                       <li>
                         <strong>October 2026:</strong> Attribution and
@@ -1020,22 +1014,31 @@ k8s-gitops-ci build-yaml --app my-app --cluster my-cluster</code></pre>
                         clearer AVP errors.
                       </li>
                       <li>
-                        <strong>November 4, 2026:</strong> Scaffold drift in
+                        <strong>November 2026:</strong>
+                        <strong>Scaffold checks:</strong> scaffold drift in
                         edited overlays treated as pre-existing when the PR adds
-                        none.
+                        none. <strong>Docs:</strong> Tekton, GitHub Actions, and
+                        local usage guides added to the docs suite.
+                        <strong>Validators:</strong> named-ports validator gains
+                        comma-list annotation exemptions; static checks now warn
+                        on missing probes (liveness, readiness, startup).
                       </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <h5>Security Checks &amp; Reporting</h5>
+                    <p>December 2026</p>
+                    <ul>
                       <li>
-                        <strong>November 9, 2026:</strong> Tekton and GitHub
-                        Actions usage guides added to the docs suite.
-                      </li>
-                      <li>
-                        <strong>November 10, 2026:</strong> Local usage guide
-                        added; named-ports validator gains comma-list annotation
-                        exemptions.
-                      </li>
-                      <li>
-                        <strong>November 11, 2026:</strong> Static checks now
-                        warn on missing probes (liveness, readiness, startup).
+                        <strong>December 2026:</strong>
+                        <strong>Security:</strong>
+                        new check flags
+                        <strong>SecurityContextConstraints</strong> granted to
+                        broad groups or users. <strong>Validation:</strong>
+                        validator now fails the run on rendered
+                        <strong>kubeconform</strong> errors instead of only
+                        reporting them, and both kubeconform passes are unified
+                        under a single PR comment section.
                       </li>
                     </ul>
                   </li>
