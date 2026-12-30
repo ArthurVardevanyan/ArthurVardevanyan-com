@@ -14,4 +14,8 @@
     <loc>https://www.arthurvardevanyan.com/k8s_gitops_ci.html</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://www.arthurvardevanyan.com/analytics_for_spotify.html</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>

@@ -342,7 +342,8 @@ h6 {
 
 .banner-cpd,
 .banner-homeLab,
-.banner-k8s {
+.banner-k8s,
+.banner-spotify {
   float: right;
   width: 80%;
 }
@@ -354,7 +355,8 @@ h6 {
   }
   .banner-cpd,
   .banner-homeLab,
-  .banner-k8s {
+  .banner-k8s,
+  .banner-spotify {
     width: 75%;
   }
 }
@@ -366,7 +368,8 @@ h6 {
   }
   .banner-cpd,
   .banner-homeLab,
-  .banner-k8s {
+  .banner-k8s,
+  .banner-spotify {
     width: 100%;
   }
 }
@@ -620,6 +623,9 @@ h3.profile-title {
   .banner-k8s {
     padding: 100px 25px !important;
   }
+  .banner-spotify {
+    padding: 100px 25px !important;
+  }
   .hide-mobile {
     display: none !important;
   }
@@ -663,6 +669,16 @@ h3.profile-title {
   background-repeat: repeat;
   background-position: top left;
   background-size: 160px 160px;
+  z-index: 2;
+}
+
+.banner-spotify {
+  padding: 175px 80px;
+  position: relative;
+  background: url("https://raw.githubusercontent.com/ArthurVardevanyan/Analytics-for-Spotify/main/img/AnalyticsForSpotifyHomePageSample.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
   z-index: 2;
 }
 .banner-overlay {
