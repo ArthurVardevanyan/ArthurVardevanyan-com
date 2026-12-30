@@ -679,7 +679,7 @@ h3.profile-title {
   background-image: url("../img/spotify/spotify_tile.png");
   background-repeat: repeat;
   background-position: top left;
-  background-size: 160px 160px;
+  background-size: 144px 144px;
   z-index: 2;
 }
 .banner-overlay {
