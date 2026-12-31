@@ -292,6 +292,12 @@
                         access via Zitadel (OIDC) and Vault.
                       </li>
                       <li>
+                        <strong>Secrets Management:</strong> External Secrets
+                        Operator as the sole secret-injection path (Vault-backed
+                        ClusterSecretStore); per-app check-then-patch Jobs for
+                        cluster-scoped resources; argocd-vault-plugin retired.
+                      </li>
+                      <li>
                         <strong>Edge Networking:</strong> Configured pfSense,
                         UniFi, and Cloudflare DDNS for robust edge routing and
                         connectivity.
@@ -921,6 +927,14 @@
                         <b>StackRox</b> migrated to the
                         <b>stackrox-operator</b>; Tekton hardened with
                         <b>restricted-v2</b>.
+                      </li>
+                      <li>
+                        <b>Secrets:</b> <b>External Secrets Operator</b> becomes
+                        the sole secret-injection path and
+                        <b>argocd-vault-plugin</b> is fully retired —
+                        placeholders migrated to <code>ExternalSecret</code>s,
+                        with per-app check-then-patch Jobs for the few
+                        cluster-scoped targets.
                       </li>
                       <li>
                         <b>DNS:</b> <b>Sable DNS</b> replaces Technitium;
