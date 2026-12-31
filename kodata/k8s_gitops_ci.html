@@ -1050,6 +1050,15 @@ k8s-gitops-ci build-yaml --app my-app --cluster my-cluster</code></pre>
                         reporting them, and both kubeconform passes are unified
                         under a single PR comment section.
                       </li>
+                      <li>
+                        <strong>December 2026:</strong>
+                        <strong>Schemas:</strong> regenerated the kubeconform
+                        schema bundle after fixing an invalid Draft-4
+                        <code>additionalProperties</code> node that the schema
+                        generator injected into the ESO
+                        SecretStore/ClusterSecretStore whitelist-rule schemas
+                        (fixed upstream in kubernetes-json-schema).
+                      </li>
                     </ul>
                   </li>
                 </ul>
